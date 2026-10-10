@@ -15,3 +15,9 @@ This landing page is meant to list all those resources, categorized by domain.
 ## Open Data
 
 ## Digital Privacy
+
+- The Digital Privacy Book
+
+- EFF Resources
+
+- Activist Checklist
